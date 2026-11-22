@@ -138,18 +138,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "BankVic",
-        "product": "Bonus Saver",
-        "rate_percentage": 5.35,
-        "conditions": "Deposit $100 per month and make no withdrawals to earn bonus interest"
-    },
-    {
-        "bank": "BankVic",
-        "product": "SMSF Saver",
-        "rate_percentage": 4.9,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Cairns bank",
         "product": "Childrens saver account",
         "rate_percentage": 3.2,
