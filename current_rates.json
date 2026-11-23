@@ -204,6 +204,12 @@
         "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
     },
     {
+        "bank": "First Option Bank",
+        "product": "Smart Start Access Saver",
+        "rate_percentage": 3.25,
+        "conditions": "No specific prerequisites found."
+    },
+    {
         "bank": "Greater Bank",
         "product": "Bonus Saver",
         "rate_percentage": 4.5,
@@ -297,6 +303,12 @@
         "bank": "Northern Inland Credit Union Limited",
         "product": "Ready Saver",
         "rate_percentage": 3.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "People First and Heritage Bank",
+        "product": "Online Saver Account",
+        "rate_percentage": 3.45,
         "conditions": "No specific prerequisites found."
     },
     {
