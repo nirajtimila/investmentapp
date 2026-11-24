@@ -68,31 +68,31 @@
     {
         "bank": "Bank First",
         "product": "Bonus Saver Account",
-        "rate_percentage": 5.3,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Bank First",
-        "product": "First Home Bonus Saver Account",
-        "rate_percentage": 5.3,
+        "rate_percentage": 5.25,
         "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Bank First",
         "product": "First Saver Account",
-        "rate_percentage": 4.65,
+        "rate_percentage": 4.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Bank First",
+        "product": "Online Saver Account",
+        "rate_percentage": 4.3,
         "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Bank First",
         "product": "Preschool Savings Account",
-        "rate_percentage": 4.55,
+        "rate_percentage": 4.8,
         "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Bank First",
         "product": "Strong Start Saver",
-        "rate_percentage": 5.65,
+        "rate_percentage": 5.9,
         "conditions": "No specific prerequisites found."
     },
     {
@@ -163,12 +163,6 @@
     },
     {
         "bank": "Credit Union SA",
-        "product": "Bonus Savings Account",
-        "rate_percentage": 4.0,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Credit Union SA",
         "product": "Children's Savings Account",
         "rate_percentage": 4.85,
         "conditions": "No specific prerequisites found."
@@ -205,8 +199,8 @@
     },
     {
         "bank": "First Option Bank",
-        "product": "Smart Start Access Saver",
-        "rate_percentage": 3.25,
+        "product": "Bonus Saver",
+        "rate_percentage": 3.55,
         "conditions": "No specific prerequisites found."
     },
     {
@@ -306,12 +300,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "People First and Heritage Bank",
-        "product": "Online Saver Account",
-        "rate_percentage": 3.45,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Qudos Bank",
         "product": "Bonus Saver",
         "rate_percentage": 5.6,
@@ -364,12 +352,6 @@
         "product": "Revolut Kids & Teens Instant Access Savings",
         "rate_percentage": 5.55,
         "conditions": "Maximum total balance for the RKT Savings sub-account is A$699.00"
-    },
-    {
-        "bank": "Royal Automobile Club of Queensland (RACQ)",
-        "product": "Bonus Saver Account",
-        "rate_percentage": 6.01,
-        "conditions": "No specific prerequisites found."
     },
     {
         "bank": "The Capricornian",
