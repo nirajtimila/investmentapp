@@ -36,6 +36,30 @@
         "conditions": "No specific prerequisites found."
     },
     {
+        "bank": "Bank Australia",
+        "product": "Bonus Saver",
+        "rate_percentage": 5.6,
+        "conditions": "Earn monthly bonus interest when $100 is deposited each month and there are no withdrawals in the month. If these conditions aren't met, you will only be eligible to receive the base variable interest rate."
+    },
+    {
+        "bank": "Bank Australia",
+        "product": "Commercial Saver",
+        "rate_percentage": 2.2,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Bank Australia",
+        "product": "Online Saver",
+        "rate_percentage": 4.95,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Bank Australia",
+        "product": "mySaver",
+        "rate_percentage": 5.6,
+        "conditions": "Earn monthly bonus interest when $10 is deposited each month and there are no withdrawals in the month. If these conditions aren't met, you will only be eligible to receive the base variable interest rate."
+    },
+    {
         "bank": "Bank First",
         "product": "Bonus Saver Account",
         "rate_percentage": 5.5,
@@ -63,6 +87,18 @@
         "bank": "Bank First",
         "product": "Strong Start Saver",
         "rate_percentage": 5.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Bank of China",
+        "product": "Online Saver",
+        "rate_percentage": 2.35,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Bank of China",
+        "product": "Online Saver Statement",
+        "rate_percentage": 3.25,
         "conditions": "No specific prerequisites found."
     },
     {
