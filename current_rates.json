@@ -73,12 +73,6 @@
     },
     {
         "bank": "Bank First",
-        "product": "First Saver Account",
-        "rate_percentage": 4.9,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Bank First",
         "product": "Preschool Savings Account",
         "rate_percentage": 4.8,
         "conditions": "No specific prerequisites found."
@@ -156,36 +150,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "Defence Bank",
-        "product": "Cadet Saver",
-        "rate_percentage": 5.5,
-        "conditions": "Available only for deposits up to $1 million."
-    },
-    {
-        "bank": "Defence Bank",
-        "product": "Kids Club Savings",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Defence Bank",
-        "product": "Max E Saver",
-        "rate_percentage": 5.75,
-        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
-    },
-    {
-        "bank": "Defence Bank",
-        "product": "Teen Saver",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Defence Bank",
-        "product": "iSaver",
-        "rate_percentage": 6.35,
-        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
-    },
-    {
         "bank": "Greater Bank",
         "product": "Bonus Saver",
         "rate_percentage": 4.5,
@@ -252,12 +216,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "NATIONAL AUSTRALIA BANK",
-        "product": "NAB Reward Saver",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Northern Inland Credit Union Limited",
         "product": "Bonus Saver",
         "rate_percentage": 4.4,
@@ -298,6 +256,12 @@
         "product": "Qsaver",
         "rate_percentage": 4.95,
         "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Qudos Bank",
+        "product": "Retirement Savings Account",
+        "rate_percentage": 4.95,
+        "conditions": "Refer to PDS for details"
     },
     {
         "bank": "Regional Australia Bank",
