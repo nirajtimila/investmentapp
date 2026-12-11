@@ -150,6 +150,36 @@
         "conditions": "No specific prerequisites found."
     },
     {
+        "bank": "Defence Bank",
+        "product": "Cadet Saver",
+        "rate_percentage": 5.5,
+        "conditions": "Available only for deposits up to $1 million."
+    },
+    {
+        "bank": "Defence Bank",
+        "product": "Kids Club Savings",
+        "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Defence Bank",
+        "product": "Max E Saver",
+        "rate_percentage": 5.75,
+        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
+    },
+    {
+        "bank": "Defence Bank",
+        "product": "Teen Saver",
+        "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Defence Bank",
+        "product": "iSaver",
+        "rate_percentage": 6.35,
+        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
+    },
+    {
         "bank": "Greater Bank",
         "product": "Bonus Saver",
         "rate_percentage": 4.5,
@@ -231,6 +261,12 @@
         "bank": "Northern Inland Credit Union Limited",
         "product": "Ready Saver",
         "rate_percentage": 3.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "People First and Heritage Bank",
+        "product": "Online Saver Account",
+        "rate_percentage": 3.7,
         "conditions": "No specific prerequisites found."
     },
     {
