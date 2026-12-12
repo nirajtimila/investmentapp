@@ -84,18 +84,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "Bank of China",
-        "product": "Online Saver",
-        "rate_percentage": 2.35,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Bank of China",
-        "product": "Online Saver Statement",
-        "rate_percentage": 3.25,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Bank of Queensland Limited",
         "product": "Future Saver Account",
         "rate_percentage": 6.25,
@@ -261,12 +249,6 @@
         "bank": "Northern Inland Credit Union Limited",
         "product": "Ready Saver",
         "rate_percentage": 3.9,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "People First and Heritage Bank",
-        "product": "Online Saver Account",
-        "rate_percentage": 3.7,
         "conditions": "No specific prerequisites found."
     },
     {
