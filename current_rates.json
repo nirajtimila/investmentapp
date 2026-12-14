@@ -84,6 +84,18 @@
         "conditions": "No specific prerequisites found."
     },
     {
+        "bank": "Bank of China",
+        "product": "Online Saver",
+        "rate_percentage": 2.35,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Bank of China",
+        "product": "Online Saver Statement",
+        "rate_percentage": 3.25,
+        "conditions": "No specific prerequisites found."
+    },
+    {
         "bank": "Bank of Queensland Limited",
         "product": "Future Saver Account",
         "rate_percentage": 6.25,
@@ -168,18 +180,6 @@
         "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
     },
     {
-        "bank": "Greater Bank",
-        "product": "Bonus Saver",
-        "rate_percentage": 4.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Greater Bank",
-        "product": "Life Saver",
-        "rate_percentage": 5.75,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Heartland",
         "product": "MySavings account",
         "rate_percentage": 5.0,
@@ -231,6 +231,18 @@
         "bank": "MyState Bank",
         "product": "Hello Saver account",
         "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "NATIONAL AUSTRALIA BANK",
+        "product": "NAB Reward Saver",
+        "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "NATIONAL AUSTRALIA BANK",
+        "product": "NAB iSaver",
+        "rate_percentage": 3.9,
         "conditions": "No specific prerequisites found."
     },
     {
