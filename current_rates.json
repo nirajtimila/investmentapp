@@ -164,7 +164,7 @@
     {
         "bank": "Defence Bank",
         "product": "Max E Saver",
-        "rate_percentage": 5.75,
+        "rate_percentage": 5.65,
         "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
     },
     {
@@ -176,8 +176,20 @@
     {
         "bank": "Defence Bank",
         "product": "iSaver",
-        "rate_percentage": 6.35,
-        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
+        "rate_percentage": 0.5,
+        "conditions": "With its high bonus rate on new accounts for the first six months up to $250,000, our iSaver offers the highest savings rate at Defence Bank."
+    },
+    {
+        "bank": "Greater Bank",
+        "product": "Bonus Saver",
+        "rate_percentage": 4.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Greater Bank",
+        "product": "Life Saver",
+        "rate_percentage": 5.75,
+        "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Heartland",
@@ -242,24 +254,6 @@
     {
         "bank": "NATIONAL AUSTRALIA BANK",
         "product": "NAB iSaver",
-        "rate_percentage": 3.9,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Northern Inland Credit Union Limited",
-        "product": "Bonus Saver",
-        "rate_percentage": 4.4,
-        "conditions": "Variable Base rate plus Bonus Interest rate is paid if you make at least one deposit of at least $1.00 and no withdrawals each month."
-    },
-    {
-        "bank": "Northern Inland Credit Union Limited",
-        "product": "Internet Saver",
-        "rate_percentage": 2.4,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Northern Inland Credit Union Limited",
-        "product": "Ready Saver",
         "rate_percentage": 3.9,
         "conditions": "No specific prerequisites found."
     },
