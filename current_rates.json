@@ -169,9 +169,9 @@
     },
     {
         "bank": "Defence Bank",
-        "product": "Teen Saver",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
+        "product": "Max E Saver",
+        "rate_percentage": 5.65,
+        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
     },
     {
         "bank": "Defence Bank",
