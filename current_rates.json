@@ -145,6 +145,18 @@
     },
     {
         "bank": "Credit Union SA",
+        "product": "Bonus Savings Account",
+        "rate_percentage": 4.0,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Credit Union SA",
+        "product": "Children's Savings Account",
+        "rate_percentage": 4.85,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Credit Union SA",
         "product": "Children's Savings Account",
         "rate_percentage": 4.85,
         "conditions": "No specific prerequisites found."
@@ -255,12 +267,6 @@
         "bank": "NATIONAL AUSTRALIA BANK",
         "product": "NAB iSaver",
         "rate_percentage": 3.9,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "People First and Heritage Bank",
-        "product": "Online Saver Account",
-        "rate_percentage": 3.7,
         "conditions": "No specific prerequisites found."
     },
     {
