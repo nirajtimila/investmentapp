@@ -186,6 +186,12 @@
         "conditions": "With its high bonus rate on new accounts for the first six months up to $250,000, our iSaver offers the highest savings rate at Defence Bank."
     },
     {
+        "bank": "First Option Bank",
+        "product": "CHRISTMAS SAVER",
+        "rate_percentage": 2.75,
+        "conditions": "No specific prerequisites found."
+    },
+    {
         "bank": "Greater Bank",
         "product": "Bonus Saver",
         "rate_percentage": 4.5,
@@ -261,6 +267,12 @@
         "bank": "NATIONAL AUSTRALIA BANK",
         "product": "NAB iSaver",
         "rate_percentage": 3.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "People First and Heritage Bank",
+        "product": "Online Saver Account",
+        "rate_percentage": 3.7,
         "conditions": "No specific prerequisites found."
     },
     {
