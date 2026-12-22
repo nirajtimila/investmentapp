@@ -175,21 +175,15 @@
     },
     {
         "bank": "Defence Bank",
-        "product": "Max E Saver",
-        "rate_percentage": 5.65,
-        "conditions": "Interest is calculated daily on the closing balance and credited on the last day of each month."
+        "product": "Teen Saver",
+        "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Defence Bank",
         "product": "iSaver",
         "rate_percentage": 0.5,
         "conditions": "With its high bonus rate on new accounts for the first six months up to $250,000, our iSaver offers the highest savings rate at Defence Bank."
-    },
-    {
-        "bank": "First Option Bank",
-        "product": "CHRISTMAS SAVER",
-        "rate_percentage": 2.75,
-        "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Greater Bank",
