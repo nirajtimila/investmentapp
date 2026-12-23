@@ -12,12 +12,6 @@
         "conditions": "Grow $100 by last business day of month"
     },
     {
-        "bank": "Alex.Bank",
-        "product": "Savings",
-        "rate_percentage": 4.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Arab Bank Australia Limited",
         "product": "Personal Online Savings Account",
         "rate_percentage": 4.95,
@@ -261,12 +255,6 @@
         "bank": "NATIONAL AUSTRALIA BANK",
         "product": "NAB iSaver",
         "rate_percentage": 3.9,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "People First and Heritage Bank",
-        "product": "Online Saver Account",
-        "rate_percentage": 3.7,
         "conditions": "No specific prerequisites found."
     },
     {
