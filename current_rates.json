@@ -180,24 +180,6 @@
         "conditions": "With its high bonus rate on new accounts for the first six months up to $250,000, our iSaver offers the highest savings rate at Defence Bank."
     },
     {
-        "bank": "First Option Bank",
-        "product": "CHRISTMAS SAVER",
-        "rate_percentage": 2.75,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Greater Bank",
-        "product": "Bonus Saver",
-        "rate_percentage": 4.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Greater Bank",
-        "product": "Life Saver",
-        "rate_percentage": 5.75,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Heartland",
         "product": "MySavings account",
         "rate_percentage": 5.0,
@@ -249,18 +231,6 @@
         "bank": "MyState Bank",
         "product": "Hello Saver account",
         "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "NATIONAL AUSTRALIA BANK",
-        "product": "NAB Reward Saver",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "NATIONAL AUSTRALIA BANK",
-        "product": "NAB iSaver",
-        "rate_percentage": 3.9,
         "conditions": "No specific prerequisites found."
     },
     {
@@ -339,12 +309,6 @@
         "bank": "The Capricornian",
         "product": "iSaver",
         "rate_percentage": 0.6,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "The Mac",
-        "product": "eSaver",
-        "rate_percentage": 2.0,
         "conditions": "No specific prerequisites found."
     },
     {
