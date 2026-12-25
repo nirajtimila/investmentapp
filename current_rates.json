@@ -234,6 +234,18 @@
         "conditions": "No specific prerequisites found."
     },
     {
+        "bank": "NATIONAL AUSTRALIA BANK",
+        "product": "NAB Reward Saver",
+        "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "NATIONAL AUSTRALIA BANK",
+        "product": "NAB iSaver",
+        "rate_percentage": 3.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
         "bank": "People First and Heritage Bank",
         "product": "Online Saver Account",
         "rate_percentage": 3.7,
@@ -334,11 +346,5 @@
         "product": "Virgin Money Grow Saver",
         "rate_percentage": 3.55,
         "conditions": "Additional variable interest rate earned on a Grow Saver where the optional Lock Saver Feature is enabled. Provide 32 days' advance notice to unlock your account or withdraw your money."
-    },
-    {
-        "bank": "Woolworths Team Bank",
-        "product": "Bonus Saver Account",
-        "rate_percentage": 4.9,
-        "conditions": "Bonus Interest is capped on a max balance of $100,000"
     }
 ]
