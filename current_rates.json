@@ -300,24 +300,6 @@
         "conditions": "Maximum total balance for the RKT Savings sub-account is A$699.00"
     },
     {
-        "bank": "The Capricornian",
-        "product": "Bonus Saver Account",
-        "rate_percentage": 5.0,
-        "conditions": "0.10% interest is applied to the entirety of the balance regardless of whether or not the bonus criteria is met."
-    },
-    {
-        "bank": "The Capricornian",
-        "product": "Everyday Saver Account",
-        "rate_percentage": 0.1,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "The Capricornian",
-        "product": "iSaver",
-        "rate_percentage": 0.6,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Up",
         "product": "Up Essentials Saver",
         "rate_percentage": 2.0,
