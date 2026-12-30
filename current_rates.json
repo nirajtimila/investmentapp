@@ -210,18 +210,6 @@
         "conditions": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate."
     },
     {
-        "bank": "Macquarie Bank Limited",
-        "product": "Macquarie Cash Management Accelerator Account",
-        "rate_percentage": 5.15,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Macquarie Bank Limited",
-        "product": "Macquarie Savings Account",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "MyState Bank",
         "product": "Bonus Saver",
         "rate_percentage": 5.45,
@@ -298,6 +286,24 @@
         "product": "Revolut Kids & Teens Instant Access Savings",
         "rate_percentage": 5.55,
         "conditions": "Maximum total balance for the RKT Savings sub-account is A$699.00"
+    },
+    {
+        "bank": "The Capricornian",
+        "product": "Bonus Saver Account",
+        "rate_percentage": 5.0,
+        "conditions": "0.10% interest is applied to the entirety of the balance regardless of whether or not the bonus criteria is met."
+    },
+    {
+        "bank": "The Capricornian",
+        "product": "Everyday Saver Account",
+        "rate_percentage": 0.1,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "The Capricornian",
+        "product": "iSaver",
+        "rate_percentage": 0.6,
+        "conditions": "No specific prerequisites found."
     },
     {
         "bank": "Up",
