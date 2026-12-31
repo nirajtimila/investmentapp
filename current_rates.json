@@ -120,24 +120,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "Cairns bank",
-        "product": "Childrens saver account",
-        "rate_percentage": 3.2,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Cairns bank",
-        "product": "Christmas Saver Account",
-        "rate_percentage": 2.25,
-        "conditions": "No specific prerequisites found."
-    },
-    {
-        "bank": "Cairns bank",
-        "product": "Online Saver account",
-        "rate_percentage": 3.0,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "Credit Union SA",
         "product": "Bonus Savings Account",
         "rate_percentage": 4.0,
@@ -210,6 +192,18 @@
         "conditions": "Interest is calculated daily and paid monthly on your balance at a tiered interest rate."
     },
     {
+        "bank": "Macquarie Bank Limited",
+        "product": "Macquarie Cash Management Accelerator Account",
+        "rate_percentage": 5.15,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "Macquarie Bank Limited",
+        "product": "Macquarie Savings Account",
+        "rate_percentage": 5.5,
+        "conditions": "No specific prerequisites found."
+    },
+    {
         "bank": "MyState Bank",
         "product": "Bonus Saver",
         "rate_percentage": 5.45,
@@ -231,6 +225,12 @@
         "bank": "NATIONAL AUSTRALIA BANK",
         "product": "NAB iSaver",
         "rate_percentage": 3.9,
+        "conditions": "No specific prerequisites found."
+    },
+    {
+        "bank": "People First and Heritage Bank",
+        "product": "Online Saver Account",
+        "rate_percentage": 3.7,
         "conditions": "No specific prerequisites found."
     },
     {
