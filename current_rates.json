@@ -204,18 +204,6 @@
         "conditions": "No specific prerequisites found."
     },
     {
-        "bank": "MyState Bank",
-        "product": "Bonus Saver",
-        "rate_percentage": 5.45,
-        "conditions": "Eligible deposit and Visa transactions are described on our web site."
-    },
-    {
-        "bank": "MyState Bank",
-        "product": "Hello Saver account",
-        "rate_percentage": 5.5,
-        "conditions": "No specific prerequisites found."
-    },
-    {
         "bank": "NATIONAL AUSTRALIA BANK",
         "product": "NAB Reward Saver",
         "rate_percentage": 5.5,
